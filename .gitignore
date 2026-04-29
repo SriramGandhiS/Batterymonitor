@@ -1,0 +1,17 @@
+# Android
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Final Artifacts
+*.apk
+*.mp4
+*.mp3

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="volt_primary">#FF00E5FF</color>
+    <color name="volt_secondary">#FF7C4DFF</color>
+    <color name="volt_background">#FF0A0E21</color>
+    <color name="volt_surface">#FF1A1F36</color>
+    <color name="volt_green">#FF00E676</color>
+    <color name="volt_yellow">#FFFFC107</color>
+    <color name="volt_red">#FFFF5252</color>
+    <color name="volt_on_background">#FFFFFFFF</color>
+</resources>
